@@ -1,0 +1,111 @@
+body {
+    background-color: #131313;
+    width: 23rem;
+    height: auto;
+    color: #ebbbb4;
+}
+
+/* Typography */
+h1 {
+    font-size: 20px;
+    color: #E5E2E1;
+}
+
+h3 {
+    margin-left: 20px;
+}
+
+h3, h4 {
+    font-weight: 400;
+}
+
+h4 {
+    font-size: 20px;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.4rem;
+    border-bottom: 1px solid #E5E2E1;
+}
+
+#title, #master-switch {
+    align-items: center;
+    gap: 0.5rem;
+}
+
+#title {
+    display: flex;
+    justify-content: space-between;
+}
+
+#title img {
+    width: 22px;
+    height: auto;
+}
+
+#master-switch {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn {
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.switch-btn {
+    background-color: rgba(255, 85, 64, 0.5);
+    width: 40px;
+    height: 20px;
+    position: relative;
+}
+
+.switch-btn::before {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background-color: #5C0000;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    transition: transform 0.2s ease;
+}
+
+.switch-btn.active {
+    background-color: rgba(255, 85, 64, 1);
+}
+
+.switch-btn.active::before {
+    transform: translateX(20px);
+    background-color: ;
+}
+
+/* Main */
+.main {
+    background-color: #1C1B1B;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 40px;
+    margin: 14px 20px 20px 20px;
+    color: #E5E2E1;
+}
+
+.action {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 1rem;
+}
+
+.btn-links {
+    background-color: #352828;
+    color: #E5E2E1;
+    padding: 5px 8px;
+}
